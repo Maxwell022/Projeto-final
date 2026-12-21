@@ -45,7 +45,7 @@ li {
 }
 
 body{
-    background-image: url(./medias/reina-tekken8-render.jpg);
+    background-image: url(/medias/reina-tekken8-render.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
