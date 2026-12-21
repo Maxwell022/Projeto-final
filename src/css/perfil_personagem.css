@@ -46,7 +46,7 @@ a{
 }
 
 body{
-    background-image: url(../medias/tekken_8_wallpaper___8k__city_background_by_vgejackler_dfjzff7.jpg);
+    background-image: url(/medias/tekken_8_wallpaper___8k__city_background_by_vgejackler_dfjzff7.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 200%;
@@ -59,15 +59,15 @@ body{
     background-color: rgb(42, 42, 42);
     margin: 0px 30px 20px 20%;
 }
-
-header img{
+.move-set{
+    width: 500px;
+    height: 500px;
     
+}
+header img{
     margin: 0px 0px 0px 30%;
     width: 30%;
     height: 30%;
-}
-.move-set{
-    margin: 20px;
 }
 
 img{
@@ -106,7 +106,7 @@ li{
 
 @media screen and (max-width: 640px){
     body{
-        background-image: url(../medias/tekken_8___mobile_wallpaper__4k_by_vgejackler_dfjzffl.jpg);
+        background-image: url(/medias/tekken_8___mobile_wallpaper__4k_by_vgejackler_dfjzffl.jpg);
         background-size: 125%;
     }
     .info{
@@ -139,7 +139,7 @@ li{
       margin: 0px 0px 0px 35%;
     }
     body{
-        background-image: url(../medias/tekken_8___mobile_wallpaper__4k_by_vgejackler_dfjzffl.jpg);
+        background-image: url(/medias/tekken_8___mobile_wallpaper__4k_by_vgejackler_dfjzffl.jpg);
         background-size: 155%;
     }
     .info{
