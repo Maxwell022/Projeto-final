@@ -6,7 +6,7 @@ senha VARCHAR(255),
 cpf VARCHAR(10));
 
 CREATE TABLE Usuarios_contatos(
-id PRIMARY KEY,
+id INTEGER PRIMARY KEY AUTO_INCREMENT,
 id_usuario INT NOT NULL,
 email VARCHAR(255),
 telefone BIGINT(14),
@@ -14,7 +14,7 @@ foreign key(id_usuario) references Usuarios(id)
 );
 
 CREATE TABLE Usuarios_enderecos(
-id PRIMARY KEY,
+id INTEGER PRIMARY KEY AUTO_INCREMENT,
 id_usuario INT NOT NULL,
 pais VARCHAR(255),
 estado VARCHAR(255),
@@ -27,7 +27,7 @@ foreign key(id_usuario) references Usuarios(id)
 );
 
 CREATE TABLE Usuarios_configuracoes_comunicacao(
-id PRIMARY KEY,
+id INTEGER PRIMARY KEY AUTO_INCREMENT,
 id_usuario INT NOT NULL,
 email VARCHAR(100),
 whatsapp BIGINT(14),
