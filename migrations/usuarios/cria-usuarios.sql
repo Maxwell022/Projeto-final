@@ -6,7 +6,7 @@ senha VARCHAR(255),
 cpf VARCHAR(11));
 
 CREATE TABLE Usuarios_contatos(
-id INTEGER PRIMARY KEY AUTO_INCREMENT,
+id  INTEGER PRIMARY KEY AUTO_INCREMENT,
 id_usuario INT NOT NULL,
 email VARCHAR(255),
 telefone BIGINT(14),
@@ -43,9 +43,8 @@ foreign key(id_usuario) references Usuarios(id)
 
 
 
+--Inserts
 
-
---Usuarios
 
 INSERT INTO Usuarios (NOME, SENHA, CPF) VALUES
 ("Ana", "AnaAnA2" ,"123456789");
@@ -94,7 +93,7 @@ INSERT INTO usuarios_enderecos(id_usuario, pais, estado, cidade, bairro, cep, lu
 
 
 INSERT INTO Usuarios (nome, senha, cpF) VALUES
-("Brenda Vera Andrea dos Santos", "1KB9MQ3u5A" , "94982417326");
+("Brenda Vera Andrea dos Santos", "1KB9MQ3u5A" , "91023012880");
 
 INSERT INTO usuarios_configuracoes_comunicacao(id_usuario, email, whatsapp, ligacao) VALUES
 ("4" , "brenda_噥牡_dossantos@scalioni.com.br", "6729039175", "1");
@@ -165,7 +164,7 @@ INSERT INTO usuarios_contatos(id_usuario, email, telefone) VALUES
 
 
 INSERT INTO usuarios_enderecos(id_usuario, pais, estado, cidade, bairro, cep, lugadouro, numero) VALUES
-("8" , "Brasil", "AC", "Rio Branco", "Bosque", "6826638443", "35a", "852");
+("8" , "Brasil", "AC", "Rio Branco", "Bosque", "65606871", "35a", "852");
 
 INSERT INTO Usuarios (nome, senha, cpF) VALUES
 ("Francisco Carlos Carlos de Paula", "h5cbPs8py5" , "90905758803");
