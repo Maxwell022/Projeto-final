@@ -1,18 +1,20 @@
 --Tabelas
 CREATE TABLE Usuarios(
-id_usuario INTEGER PRIMARY KEY AUTO_INCREMENT,
+id INTEGER PRIMARY KEY AUTO_INCREMENT,
 nome VARCHAR(255),
 senha VARCHAR(255),
-cpf DOUBLE);
+cpf VARCHAR(10));
 
 CREATE TABLE Usuarios_contatos(
+id PRIMARY KEY,
 id_usuario INT NOT NULL,
 email VARCHAR(255),
 telefone BIGINT(14),
-foreign key(id_usuario) references Usuarios(id_usuario)
+foreign key(id_usuario) references Usuarios(id)
 );
 
 CREATE TABLE Usuarios_enderecos(
+id PRIMARY KEY,
 id_usuario INT NOT NULL,
 pais VARCHAR(255),
 estado VARCHAR(255),
@@ -21,15 +23,16 @@ bairro VARCHAR(50),
 cep INT(8),
 lugadouro VARCHAR(255),
 numero VARCHAR(20),
-foreign key(id_usuario) references Usuarios(id_usuario)
+foreign key(id_usuario) references Usuarios(id)
 );
 
 CREATE TABLE Usuarios_configuracoes_comunicacao(
+id PRIMARY KEY,
 id_usuario INT NOT NULL,
 email VARCHAR(100),
 whatsapp BIGINT(14),
 ligacao TINYINT,
-foreign key(id_usuario) references Usuarios(id_usuario)
+foreign key(id_usuario) references Usuarios(id)
 );
 
 
